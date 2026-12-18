@@ -1,0 +1,42 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: docextract
+      POSTGRES_PASSWORD: docextract
+      POSTGRES_DB: docextract
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docextract"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://docextract:docextract@db:5432/docextract
+      UPLOAD_DIR: /app/uploads
+    ports:
+      - "8000:8000"
+    volumes:
+      - uploads:/app/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Optional: a free local model. Start with `docker compose --profile local-llm up`,
+  # then `docker compose exec ollama ollama pull qwen2.5:3b` and set in .env:
+  #   EXTRACTOR=llm  LLM_BASE_URL=http://ollama:11434/v1  LLM_MODEL=qwen2.5:3b
+  ollama:
+    image: ollama/ollama
+    profiles: ["local-llm"]
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  pgdata:
+  uploads:
+  ollama:
