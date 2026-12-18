@@ -1,0 +1,536 @@
+{
+  "invoice_01_us.pdf": {
+    "vendor_name": "Indus Tech Solutions",
+    "invoice_number": "INV-7851",
+    "invoice_date": "2026-06-15",
+    "due_date": "2026-07-15",
+    "currency": "USD",
+    "subtotal": "832.26",
+    "tax": "41.61",
+    "total": "873.87",
+    "line_items": [
+      {
+        "description": "Packaging boxes (100 pcs)",
+        "quantity": "9",
+        "unit_price": "23.85",
+        "amount": "214.65"
+      },
+      {
+        "description": "A4 paper ream",
+        "quantity": "6",
+        "unit_price": "5.18",
+        "amount": "31.08"
+      },
+      {
+        "description": "Laser toner cartridge",
+        "quantity": "9",
+        "unit_price": "65.17",
+        "amount": "586.53"
+      }
+    ]
+  },
+  "invoice_02_pk.pdf": {
+    "vendor_name": "Crescent Packaging (Pvt) Ltd",
+    "invoice_number": "38977",
+    "invoice_date": "2026-02-05",
+    "due_date": "2026-02-19",
+    "currency": "PKR",
+    "subtotal": "452032.00",
+    "tax": "76845.44",
+    "total": "528877.44",
+    "line_items": [
+      {
+        "description": "Laser toner cartridge",
+        "quantity": "1",
+        "unit_price": "14078.40",
+        "amount": "14078.40"
+      },
+      {
+        "description": "Annual software licence",
+        "quantity": "4",
+        "unit_price": "78702.40",
+        "amount": "314809.60"
+      },
+      {
+        "description": "Packaging boxes (100 pcs)",
+        "quantity": "10",
+        "unit_price": "12314.40",
+        "amount": "123144.00"
+      }
+    ]
+  },
+  "invoice_03_eu.pdf": {
+    "vendor_name": "Indus Tech Solutions GmbH",
+    "invoice_number": "A-57/2026",
+    "invoice_date": "2026-01-24",
+    "due_date": null,
+    "currency": "EUR",
+    "subtotal": null,
+    "tax": null,
+    "total": "2376.59",
+    "line_items": [
+      {
+        "description": "Cloud hosting (monthly)",
+        "quantity": "9",
+        "unit_price": "88.59",
+        "amount": "797.31"
+      },
+      {
+        "description": "Packaging boxes (100 pcs)",
+        "quantity": "10",
+        "unit_price": "32.63",
+        "amount": "326.30"
+      },
+      {
+        "description": "Office chair",
+        "quantity": "9",
+        "unit_price": "139.22",
+        "amount": "1252.98"
+      }
+    ]
+  },
+  "invoice_04_us.pdf": {
+    "vendor_name": "Kestrel Software",
+    "invoice_number": "INV-8424",
+    "invoice_date": "2026-02-19",
+    "due_date": "2026-03-21",
+    "currency": "USD",
+    "subtotal": "253.34",
+    "tax": "20.27",
+    "total": "273.61",
+    "line_items": [
+      {
+        "description": "Delivery charges",
+        "quantity": "10",
+        "unit_price": "13.43",
+        "amount": "134.30"
+      },
+      {
+        "description": "A4 paper ream",
+        "quantity": "8",
+        "unit_price": "14.88",
+        "amount": "119.04"
+      }
+    ]
+  },
+  "invoice_05_pk.pdf": {
+    "vendor_name": "Helios Cloud Services (Pvt) Ltd",
+    "invoice_number": "25475",
+    "invoice_date": "2026-07-05",
+    "due_date": "2026-07-19",
+    "currency": "PKR",
+    "subtotal": "1386618.80",
+    "tax": "235725.20",
+    "total": "1622344.00",
+    "line_items": [
+      {
+        "description": "Network switch 24-port",
+        "quantity": "10",
+        "unit_price": "69546.40",
+        "amount": "695464.00"
+      },
+      {
+        "description": "Office chair",
+        "quantity": "9",
+        "unit_price": "67824.40",
+        "amount": "610419.60"
+      },
+      {
+        "description": "Delivery charges",
+        "quantity": "6",
+        "unit_price": "9763.60",
+        "amount": "58581.60"
+      },
+      {
+        "description": "A4 paper ream",
+        "quantity": "8",
+        "unit_price": "2769.20",
+        "amount": "22153.60"
+      }
+    ]
+  },
+  "invoice_06_eu.pdf": {
+    "vendor_name": "Helios Cloud Services GmbH",
+    "invoice_number": "A-18/2026",
+    "invoice_date": "2026-09-20",
+    "due_date": null,
+    "currency": "EUR",
+    "subtotal": null,
+    "tax": null,
+    "total": "4446.75",
+    "line_items": [
+      {
+        "description": "Office chair",
+        "quantity": "1",
+        "unit_price": "105.43",
+        "amount": "105.43"
+      },
+      {
+        "description": "Consulting hours",
+        "quantity": "9",
+        "unit_price": "71.94",
+        "amount": "647.46"
+      },
+      {
+        "description": "Delivery charges",
+        "quantity": "6",
+        "unit_price": "18.93",
+        "amount": "113.58"
+      },
+      {
+        "description": "Network switch 24-port",
+        "quantity": "12",
+        "unit_price": "264.74",
+        "amount": "3176.88"
+      },
+      {
+        "description": "Packaging boxes (100 pcs)",
+        "quantity": "10",
+        "unit_price": "40.34",
+        "amount": "403.40"
+      }
+    ]
+  },
+  "invoice_07_us.pdf": {
+    "vendor_name": "Atlas Print House",
+    "invoice_number": "INV-3753",
+    "invoice_date": "2026-02-17",
+    "due_date": "2026-03-19",
+    "currency": "USD",
+    "subtotal": "2052.39",
+    "tax": "102.62",
+    "total": "2155.01",
+    "line_items": [
+      {
+        "description": "LED panel light",
+        "quantity": "12",
+        "unit_price": "22.68",
+        "amount": "272.16"
+      },
+      {
+        "description": "Laser toner cartridge",
+        "quantity": "11",
+        "unit_price": "103.01",
+        "amount": "1133.11"
+      },
+      {
+        "description": "A4 paper ream",
+        "quantity": "5",
+        "unit_price": "11.90",
+        "amount": "59.50"
+      },
+      {
+        "description": "Consulting hours",
+        "quantity": "11",
+        "unit_price": "53.42",
+        "amount": "587.62"
+      }
+    ]
+  },
+  "invoice_08_pk.pdf": {
+    "vendor_name": "Ravi Textiles (Pvt) Ltd",
+    "invoice_number": "82118",
+    "invoice_date": "2026-03-01",
+    "due_date": "2026-03-15",
+    "currency": "PKR",
+    "subtotal": "1019942.00",
+    "tax": "173390.14",
+    "total": "1193332.14",
+    "line_items": [
+      {
+        "description": "A4 paper ream",
+        "quantity": "4",
+        "unit_price": "3399.20",
+        "amount": "13596.80"
+      },
+      {
+        "description": "Network switch 24-port",
+        "quantity": "7",
+        "unit_price": "87553.20",
+        "amount": "612872.40"
+      },
+      {
+        "description": "Cloud hosting (monthly)",
+        "quantity": "2",
+        "unit_price": "29262.80",
+        "amount": "58525.60"
+      },
+      {
+        "description": "Laser toner cartridge",
+        "quantity": "8",
+        "unit_price": "26824.00",
+        "amount": "214592.00"
+      },
+      {
+        "description": "Consulting hours",
+        "quantity": "9",
+        "unit_price": "13372.80",
+        "amount": "120355.20"
+      }
+    ]
+  },
+  "invoice_09_eu.pdf": {
+    "vendor_name": "Northwind Supplies GmbH",
+    "invoice_number": "A-63/2026",
+    "invoice_date": "2026-05-23",
+    "due_date": null,
+    "currency": "EUR",
+    "subtotal": null,
+    "tax": null,
+    "total": "1443.66",
+    "line_items": [
+      {
+        "description": "Consulting hours",
+        "quantity": "3",
+        "unit_price": "37.39",
+        "amount": "112.17"
+      },
+      {
+        "description": "Packaging boxes (100 pcs)",
+        "quantity": "4",
+        "unit_price": "46.97",
+        "amount": "187.88"
+      },
+      {
+        "description": "Network switch 24-port",
+        "quantity": "4",
+        "unit_price": "153.95",
+        "amount": "615.80"
+      },
+      {
+        "description": "Laser toner cartridge",
+        "quantity": "8",
+        "unit_price": "59.87",
+        "amount": "478.96"
+      },
+      {
+        "description": "A4 paper ream",
+        "quantity": "5",
+        "unit_price": "9.77",
+        "amount": "48.85"
+      }
+    ]
+  },
+  "invoice_10_us.pdf": {
+    "vendor_name": "Crescent Packaging",
+    "invoice_number": "INV-2696",
+    "invoice_date": "2026-10-01",
+    "due_date": "2026-10-31",
+    "currency": "USD",
+    "subtotal": "8043.50",
+    "tax": "643.48",
+    "total": "8686.98",
+    "line_items": [
+      {
+        "description": "Delivery charges",
+        "quantity": "9",
+        "unit_price": "30.29",
+        "amount": "272.61"
+      },
+      {
+        "description": "Consulting hours",
+        "quantity": "11",
+        "unit_price": "80.39",
+        "amount": "884.29"
+      },
+      {
+        "description": "Office chair",
+        "quantity": "12",
+        "unit_price": "97.69",
+        "amount": "1172.28"
+      },
+      {
+        "description": "Annual software licence",
+        "quantity": "8",
+        "unit_price": "714.29",
+        "amount": "5714.32"
+      }
+    ]
+  },
+  "invoice_11_pk.pdf": {
+    "vendor_name": "Kestrel Software (Pvt) Ltd",
+    "invoice_number": "19216",
+    "invoice_date": "2026-09-04",
+    "due_date": "2026-09-18",
+    "currency": "PKR",
+    "subtotal": "890047.20",
+    "tax": "151308.02",
+    "total": "1041355.22",
+    "line_items": [
+      {
+        "description": "A4 paper ream",
+        "quantity": "3",
+        "unit_price": "1750.00",
+        "amount": "5250.00"
+      },
+      {
+        "description": "Network switch 24-port",
+        "quantity": "6",
+        "unit_price": "97115.20",
+        "amount": "582691.20"
+      },
+      {
+        "description": "Laser toner cartridge",
+        "quantity": "1",
+        "unit_price": "13095.60",
+        "amount": "13095.60"
+      },
+      {
+        "description": "LED panel light",
+        "quantity": "1",
+        "unit_price": "9298.80",
+        "amount": "9298.80"
+      },
+      {
+        "description": "Annual software licence",
+        "quantity": "3",
+        "unit_price": "93237.20",
+        "amount": "279711.60"
+      }
+    ]
+  },
+  "invoice_12_eu.pdf": {
+    "vendor_name": "Indus Tech Solutions GmbH",
+    "invoice_number": "A-43/2026",
+    "invoice_date": "2026-04-17",
+    "due_date": null,
+    "currency": "EUR",
+    "subtotal": null,
+    "tax": null,
+    "total": "6788.46",
+    "line_items": [
+      {
+        "description": "Office chair",
+        "quantity": "8",
+        "unit_price": "120.25",
+        "amount": "962.00"
+      },
+      {
+        "description": "Cloud hosting (monthly)",
+        "quantity": "2",
+        "unit_price": "209.93",
+        "amount": "419.86"
+      },
+      {
+        "description": "Consulting hours",
+        "quantity": "8",
+        "unit_price": "64.35",
+        "amount": "514.80"
+      },
+      {
+        "description": "Annual software licence",
+        "quantity": "8",
+        "unit_price": "608.75",
+        "amount": "4870.00"
+      },
+      {
+        "description": "Delivery charges",
+        "quantity": "2",
+        "unit_price": "10.90",
+        "amount": "21.80"
+      }
+    ]
+  },
+  "invoice_13_us.pdf": {
+    "vendor_name": "Indus Tech Solutions",
+    "invoice_number": "INV-9493",
+    "invoice_date": "2026-09-03",
+    "due_date": "2026-10-03",
+    "currency": "USD",
+    "subtotal": "8310.03",
+    "tax": "831.00",
+    "total": "9141.03",
+    "line_items": [
+      {
+        "description": "Annual software licence",
+        "quantity": "9",
+        "unit_price": "674.15",
+        "amount": "6067.35"
+      },
+      {
+        "description": "A4 paper ream",
+        "quantity": "3",
+        "unit_price": "4.55",
+        "amount": "13.65"
+      },
+      {
+        "description": "Network switch 24-port",
+        "quantity": "9",
+        "unit_price": "247.67",
+        "amount": "2229.03"
+      }
+    ]
+  },
+  "invoice_14_pk.pdf": {
+    "vendor_name": "Blue Harbor Logistics (Pvt) Ltd",
+    "invoice_number": "39719",
+    "invoice_date": "2026-07-07",
+    "due_date": "2026-07-21",
+    "currency": "PKR",
+    "subtotal": "1291586.80",
+    "tax": "219569.76",
+    "total": "1511156.56",
+    "line_items": [
+      {
+        "description": "Consulting hours",
+        "quantity": "11",
+        "unit_price": "12115.60",
+        "amount": "133271.60"
+      },
+      {
+        "description": "Network switch 24-port",
+        "quantity": "10",
+        "unit_price": "111574.40",
+        "amount": "1115744.00"
+      },
+      {
+        "description": "Delivery charges",
+        "quantity": "4",
+        "unit_price": "10642.80",
+        "amount": "42571.20"
+      }
+    ]
+  },
+  "invoice_15_eu.pdf": {
+    "vendor_name": "Blue Harbor Logistics GmbH",
+    "invoice_number": "A-35/2026",
+    "invoice_date": "2026-04-13",
+    "due_date": null,
+    "currency": "EUR",
+    "subtotal": null,
+    "tax": null,
+    "total": "6272.62",
+    "line_items": [
+      {
+        "description": "Consulting hours",
+        "quantity": "8",
+        "unit_price": "46.23",
+        "amount": "369.84"
+      },
+      {
+        "description": "A4 paper ream",
+        "quantity": "4",
+        "unit_price": "11.05",
+        "amount": "44.20"
+      },
+      {
+        "description": "Annual software licence",
+        "quantity": "8",
+        "unit_price": "658.12",
+        "amount": "5264.96"
+      },
+      {
+        "description": "Packaging boxes (100 pcs)",
+        "quantity": "6",
+        "unit_price": "23.29",
+        "amount": "139.74"
+      },
+      {
+        "description": "Office chair",
+        "quantity": "4",
+        "unit_price": "113.47",
+        "amount": "453.88"
+      }
+    ]
+  }
+}
